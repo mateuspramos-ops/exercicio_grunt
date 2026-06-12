@@ -1,0 +1,13 @@
+{
+  "name": "exercicio-grunt",
+  "version": "1.0.0",
+  "description": "Exercício Grunt — compilação LESS e compressão de JavaScript",
+  "scripts": {
+    "grunt": "grunt"
+  },
+  "devDependencies": {
+    "grunt": "^1.6.1",
+    "grunt-contrib-less": "^3.0.0",
+    "grunt-contrib-uglify": "^5.2.2"
+  }
+}

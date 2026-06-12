@@ -1,0 +1,130 @@
+// less/main.less
+
+// Variáveis
+@color-primary:    #8257e5;
+@color-bg:         #0f0f0f;
+@color-bg-card:    #1a1a1a;
+@color-text:       #e1e1e6;
+@color-text-muted: #8d8d99;
+@color-border:     #29292e;
+@color-white:      #ffffff;
+
+@font-family:      'Roboto', sans-serif;
+@font-size-base:   16px;
+@spacing-sm:       16px;
+@spacing-md:       24px;
+@spacing-lg:       40px;
+@border-radius:    8px;
+@container-width:  1200px;
+
+// Reset
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: @font-family;
+}
+
+body {
+  background-color: @color-bg;
+  color: @color-text;
+  font-size: @font-size-base;
+  line-height: 1.7;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+// Container
+.container {
+  max-width: @container-width;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 @spacing-md;
+}
+
+// Header
+header {
+  background-color: @color-bg-card;
+  border-bottom: 1px solid @color-border;
+  padding: @spacing-sm 0;
+
+  .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: @color-white;
+
+    span { color: @color-primary; }
+  }
+
+  nav ul {
+    display: flex;
+    list-style: none;
+    gap: @spacing-md;
+
+    a {
+      color: @color-text-muted;
+      font-size: 14px;
+
+      &:hover { color: @color-primary; }
+    }
+  }
+}
+
+// Hero
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: @spacing-lg @spacing-md;
+
+  h1 {
+    font-size: 48px;
+    font-weight: bold;
+    color: @color-white;
+    margin-bottom: @spacing-sm;
+
+    span { color: @color-primary; }
+  }
+
+  p {
+    font-size: 18px;
+    color: @color-text-muted;
+    max-width: 500px;
+    margin-bottom: @spacing-lg;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 12px @spacing-md;
+    background-color: @color-primary;
+    color: @color-white;
+    border-radius: @border-radius;
+    font-weight: bold;
+
+    &:hover { opacity: 0.85; }
+  }
+}
+
+// Footer
+footer {
+  background-color: @color-bg-card;
+  border-top: 1px solid @color-border;
+  padding: @spacing-sm;
+  text-align: center;
+  font-size: 14px;
+  color: @color-text-muted;
+
+  span { color: @color-primary; }
+}
